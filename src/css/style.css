@@ -1,2 +1,27 @@
 @import url(./reset.css);
 @import url(./design_system.css);
+
+body{
+    margin: 0 1.9rem;
+    background-color: #fcf8f5;
+}
+
+.header-title{
+    background-color: #FF7A3A;
+    border-radius: 3px;
+    height: 3rem;
+    width: auto;
+    text-align: center;
+    justify-content: center;
+}
+
+.main-content{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.main-content__subtitle {
+    height: 4rem;
+    text-align: center;
+    margin-top: 18px;
+}
