@@ -1,0 +1,28 @@
+{
+  "name": "catalogo_de_filmes",
+  "version": "1.0.0",
+  "description": "Catalogo de Filmes utilizando tabelas",
+  "keywords": [
+    "filmes",
+    "tabelas",
+    "catalogo",
+    "audio",
+    "video",
+    "descricao"
+  ],
+  "homepage": "https://github.com/rebeca-magri/catalogo_de_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/rebeca-magri/catalogo_de_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rebeca-magri/catalogo_de_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Rebeca",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
