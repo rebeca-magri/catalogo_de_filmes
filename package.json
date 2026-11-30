@@ -1,7 +1,7 @@
 {
   "name": "catalogo_de_filmes",
   "version": "1.0.0",
-  "description": "Catalogo de Filmes utilizando tabelas",
+  "description": "Catalogo de Filmes utilizando Tabelas com Acessibilidade",
   "keywords": [
     "filmes",
     "tabelas",
@@ -20,8 +20,7 @@
   },
   "license": "ISC",
   "author": "Rebeca",
-  "type": "commonjs",
-  "main": "index.js",
+  "main": "index.html",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }

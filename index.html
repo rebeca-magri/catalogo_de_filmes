@@ -1,13 +1,55 @@
 <!DOCTYPE html>
-<html lang="PT-br">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catalogo de Filmes utilizando Tabelas com Acessibilidade">
     <title>Catálogo de Filmes</title>
-    
+
     <link rel="stylesheet" href="./src/css/style.css">
 </head>
 <body>
-    
+    <header class="header-title">
+        <h1>Catálogo de Filmes</h1>
+    </header>
+    <main class="main-content">
+        <h2>O que assistir hoje?</h2>
+        <p>Explore nossa lista atualizada com os melhores filmes do acervo. Filtre ou navegue pela tabela abaixo para descobrir sinopses, atores e onde dar o play na sua próxima sessão.</p>
+
+        <table class="table-catalogo">
+            <thead> 
+                <tr>
+                    <th class="table-catalogo__title" colspan="7">Filmes em Catálogo</th>
+                </tr>
+
+                <tr>
+                    <th class="table-alunos__cabecalho">Poster</th>
+                    <th class="table-alunos__cabecalho">Título</th>
+                    <th class="table-alunos__cabecalho">Data do Lançamento</th>
+                    <th class="table-alunos__cabecalho">Autores</th>
+                    <th class="table-alunos__cabecalho">Sinopse</th>
+                    <th class="table-alunos__cabecalho">Trailer</th>
+                    <th class="table-alunos__cabecalho">Transcrição</th>
+                </tr>
+            </thead>
+
+            <tbody> 
+                <tr>
+                    <td><img src="" alt=""></td>
+                    <td>A Odisseia</td>
+                    <td>16/07/2026</td>
+                    <td>Matt Damon; Anne Hathaway; Tom Holland; Zendaya; Robert Pattinson; Charlize Theron; Lupita Nyong'o; Jon Bernthal; Samantha Morton; Himesh Patel; John Leguizamo; Mia Goth; Elliot Page; Benny Safdie; Bill Irwin.</td>
+                    <td>Após o fim da Guerra de Troia, o rei Odisseu (Matt Damon) enfrenta uma longa e perigosa viagem de volta para Ítaca a fim de reencontrar sua esposa, Penélope (Anne Hathaway), e seu filho, Telêmaco (Tom Holland). No caminho, ele desafia mares hostis, a fúria de deuses e criaturas míticas, como o ciclope Polifemo e as sereias, enquanto o reino é pressionado por pretendentes ao trono.</td>
+                    <td><iframe width="320" height="240" src="https://www.youtube.com/embed/fF9hQP0vht8?si=kZdORMzw5WqGk_O4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td><audio src="./src/audios/A_Odisseia.mp3" controls></audio></td>
+                </tr>
+
+                
+            </tbody>
+
+        </table>
+        
+
+    </main>
 </body>
 </html>
