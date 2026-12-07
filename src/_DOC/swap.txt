@@ -1,0 +1,96 @@
+
+
+.header-title h1 {
+    font-size: var(--texto-xl);
+    color: var(--cor-superficie);
+}
+
+.main-content{
+    width: 100%;
+}
+
+.main-content__subtitle {
+    text-align: center;
+    margin: var(--espaco-grande) 0;
+}
+
+.main-content__subtitle h2 {
+    font-size: var(--texto-lg);
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.table-catalogo {
+    max-width: 100%;
+    border-collapse: collapse;
+    background-color: var(--cor-superficie);
+    margin-bottom: var(--espaco-grande);
+    overflow-y: auto; /* rolagem */
+    justify-content: center;
+    align-items: center;
+}
+
+.table-catalogo__title {
+    height: 3rem;
+    border-radius: var(--borda-arredondada);
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    font-size: var(--texto-lg);
+}
+
+.table-alunos__cabecalho{
+    height: 2.5rem;
+    padding: 0.75rem;
+    width: auto;
+    text-align: center;
+    border: 1px solid var(--cor-borda);
+    font-size: var(--texto-sm);
+}
+
+.table-catalogo td {
+    padding: 0.75rem;
+    border: 1px solid var(--cor-borda);
+    font-size: var(--texto-sm);
+}
+
+.table-catalogo img {
+    min-width: 150px;
+}
+
+.table-catalogo iframe {
+    min-width: 260px;
+    height: 150px;
+}
+
+.table-catalogo audio {
+    min-width: 260px;
+    height: 150px;
+}
+
+.table-catalogo_lancamento h2{
+    height: 3rem;
+    border-radius: var(--borda-arredondada);
+    background-color: var(--cor-fundo-title-lancamento);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.table-catalogo_lancamento h2 {
+    font-size: var(--texto-lg);
+    color: var(--cor-title-lancamento);
+}
+
+.table-catalogo_lancamento td,
+.table-catalogo_lancamento th{
+    border: 1px solid var(--cor-borda-lancamento);
+    background-color: var(--cor-fundo-lancamento);
+}
+
+.table-catalogo__footer td {
+    text-align: center;
+    color: var(--cor-texto-leve);
+    font-size: var(--texto-xs);
+    padding: var(--espaco-pequeno);
+}
+
+

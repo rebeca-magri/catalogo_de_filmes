@@ -2,15 +2,20 @@
 @import url(./design_system.css);
 
 body{
-    margin: 0 1.9rem;
-    background-color: #fcf8f5;
+    margin: 0 var(--espaco-grande);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte);
+    font-size: var(--texto-normal);
+    line-height: 1.5; /* altura da linha */
 }
 
 .header-title{
-    background-color: #FF7A3A;
-    border-radius: 3px;
+    background-color: var(--cor-primaria);
+    border-radius: var(--borda-arredondada);
     height: 4rem;
-    width: auto;
+    width: 100%;
+    display: flex;
     text-align: center;
     justify-content: center;
 }
