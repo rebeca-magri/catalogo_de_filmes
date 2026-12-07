@@ -20,43 +20,51 @@ body{
     justify-content: center;
 }
 
+.header-title h1 {
+    font-size: var(--texto-extra-grande);
+    color: var(--cor-tabela);
+}
+
 .main-content{
     width: 100%;
-    border-collapse: collapse;
 }
 
 .main-content__subtitle {
-    height: 4rem;
     text-align: center;
-    margin: 18px 0;
+    margin: var(--espaco-grande) 0;
+}
+
+.main-content__subtitle h2 {
+    font-size: var(--texto-grande);
+    margin-bottom: var(--espaco-pequeno);
 }
 
 .table-catalogo {
     max-width: 100%;
-    overflow-y: auto;
+    overflow-y: auto; /* rolagem */
+    border-collapse: collapse;
     justify-content: center;
     align-items: center;
-}
-
-
-.table-catalogo tbody{
-    gap: 15px;
-    border: solid black 0.5px;
+    background-color: var(--cor-tabela);
+    margin-bottom: var(--espaco-grande);
 }
 
 .table-catalogo__title{
     height: 3rem;
-    background: #f3984e;
-    text-align: center;
-    border-radius: 3px;
+    background: var(--cor-secundaria);
+    border-radius: var(--borda-arredondada);
+    color: var(--cor-texto);
+    font-size: var(--espaco-grande);
 }
 
 .table-alunos__cabecalho{
     border-collapse: collapse;
     height: 2.5rem;
+    padding: 0.75rem;
     width: auto;
     text-align: center;
-    border: solid black 0.5px;
-    border-radius: 3px;
+    border: 1px solid var(--cor-borda);
     gap: 10px;
+    font-size: var(--texto-pequeno);
 }
+
