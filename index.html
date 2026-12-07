@@ -27,19 +27,19 @@
                 </tr>
 
                 <tr>
-                    <th class="table-alunos__cabecalho">Cartaz</th>
-                    <th class="table-alunos__cabecalho">Título</th>
-                    <th class="table-alunos__cabecalho">Data do Lançamento</th>
-                    <th class="table-alunos__cabecalho">Período em Cartaz</th>
-                    <th class="table-alunos__cabecalho">Autores</th>
-                    <th class="table-alunos__cabecalho">Sinopse</th>
-                    <th class="table-alunos__cabecalho">Trailer</th>
-                    <th class="table-alunos__cabecalho">Transcrição</th>
+                    <th class="table-alunos__cabecalho" scope="col">Cartaz</th>
+                    <th class="table-alunos__cabecalho" scope="col">Título</th>
+                    <th class="table-alunos__cabecalho" scope="col">Data do Lançamento</th>
+                    <th class="table-alunos__cabecalho" scope="col">Período em Cartaz</th>
+                    <th class="table-alunos__cabecalho" scope="col">Autores</th>
+                    <th class="table-alunos__cabecalho" scope="col">Sinopse</th>
+                    <th class="table-alunos__cabecalho" scope="col">Trailer</th>
+                    <th class="table-alunos__cabecalho" scope="col">Transcrição</th>
                 </tr>
             </thead>
 
-            <tbody class="table-catalogo__body"> 
-                <tr class="table-catalogo__tr">
+            <tbody> 
+                <tr>
                     <td><img src="https://placehold.co/200x300?text=A+Odisseia" alt="Cartaz do filme A Odisseia"></td>
                     <td>A Odisseia</td>
                     <td>16/07/2026</td>
@@ -50,7 +50,7 @@
                     <td><audio src="./src/audios/A_Odisseia.mp3" controls></audio></td>
                 </tr>
 
-                <tr class="table-catalogo__tr">
+                <tr>
                     <td><img src="https://placehold.co/200x300?text=Devoradores+de+Estrelas" alt="Cartaz do filme Devoradores de Estrelas"></td>
                     <td>Devoradores de Estrelas</td>
                     <td>19/03/2026</td>
@@ -61,7 +61,7 @@
                     <td><audio src="./src/audios/Devoradores_de_Estrelas.mp3" controls></audio></td>
                 </tr>
                 
-                <tr class="table-catalogo__tr">
+                <tr>
                     <td><img src="https://placehold.co/200x300?text=Pecadores" alt="Cartaz do filme Pecadores"></td>
                     <td>Pecadores</td>
                     <td>17/04/2025</td>
@@ -72,22 +72,47 @@
                     <td><audio src="./src/audios/Pecadores.mp3" controls></audio></td>
                 </tr>
             </tbody>
-
-            <section class="table-catalogo_lançamentos">
-                <tr>
-                    <td><img src="https://placehold.co/200x300?text=Como+Treinar+o+Seu+Dragão+1" alt="Cartaz do filme Como Treinar o Seu Dragão 1 - Live Action"></td>
-                    <td>Como Treinar o Seu Dragão 1 - Live Action</td>
-                    <td>12/06/2027</td>
-                    <td>De 12 de junho de 2027 até o o início de setembro de 2027</td>
-                    <td>Mason Thames; Nico Parker; Gerard Butler; Nick Frost; Julian Dennison; Gabriel Howell; Bronwyn James; Harry Trevaldwyn </td>
-                    <td>Em Como Treinar o Seu Dragão, o jovem viking Soluço vive na ilha de Berk, onde combater dragões faz parte da tradição. Sem o porte físico dos outros guerreiros, ele tenta provar seu valor e acaba ferindo e poupando um raro Fúria da Noite, a quem chama de Banguela. Após criar uma cauda artificial para o dragão voltar a voar, Soluço descobre uma nova perspectiva sobre essas criaturas e desafia os costumes de sua aldeia para tentar unir humanos e dragões.</td>
-                    <td><iframe width="320" height="240" src="https://www.youtube.com/embed/HIbwgbbJzSs?si=HWGWcmfRW69kVIsR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-                    <td><audio src="./src/audios/Como_treinar_seu_dragao_1.mp3" controls></audio></td>
-                </tr>
-            </section>
         </table>
-        
 
+        <!-- Seção de filme destaque -->
+        <section class="table-catalogo_lancamentos">
+            <h2>Filme em Destaque</h2>
+
+            <table class="table-catalogo">
+                <thead> 
+                    <tr>
+                        <th class="table-alunos__cabecalho" scope="col">Cartaz</th>
+                        <th class="table-alunos__cabecalho" scope="col">Título</th>
+                        <th class="table-alunos__cabecalho" scope="col">Data do Lançamento</th>
+                        <th class="table-alunos__cabecalho" scope="col">Período em Cartaz</th>
+                        <th class="table-alunos__cabecalho" scope="col">Autores</th>
+                        <th class="table-alunos__cabecalho" scope="col">Sinopse</th>
+                        <th class="table-alunos__cabecalho" scope="col">Trailer</th>
+                        <th class="table-alunos__cabecalho" scope="col">Transcrição</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><img src="https://placehold.co/200x300?text=Como+Treinar+o+Seu+Dragão" alt="Cartaz do filme Como Treinar o Seu Dragão - Live Action"></td>
+                        <td>Como Treinar o Seu Dragão - Live Action</td>
+                        <td>12/06/2027</td>
+                        <td>De <strong>12 de junho de 2027</strong> até o início de <strong>setembro</strong> de 2027.</td>
+                        <td>Mason Thames; Nico Parker; Gerard Butler; Nick Frost; Julian Dennison; Gabriel Howell; Bronwyn James; Harry Trevaldwyn.</td>
+                        <td>Em Como Treinar o Seu Dragão, o jovem viking Soluço vive na ilha de Berk, onde combater dragões faz parte da tradição. Sem o porte físico dos outros guerreiros, ele tenta provar seu valor e acaba ferindo e poupando um raro Fúria da Noite, a quem chama de Banguela. Após criar uma cauda artificial para o dragão voltar a voar, Soluço descobre uma nova perspectiva sobre essas criaturas e desafia os costumes de sua aldeia para tentar unir humanos e dragões.</td>
+                        <td><iframe width="320" height="240" src="https://www.youtube.com/embed/HIbwgbbJzSs?si=HWGWcmfRW69kVIsR" title="Trailer do filme Como Treinar o Seu Dragão - Live Action" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td><audio src="./src/audios/Como_treinar_seu_dragao_1.mp3" controls aria-label="Áudio de transcrição de Como Treinar o Seu Dragão - Live Action"></audio></td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="8">&copy; 2026 Catálogo de Filmes. Todos os direitos reservados. Os cartazes, sinopses e trailers pertencem aos seus respectivos estúdios e distribuidoras.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        
     </main>
 </body>
 </html>
