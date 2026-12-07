@@ -20,7 +20,7 @@
             <br>Filtre ou navegue pela tabela abaixo para descobrir sinopses, atores e onde dar o play na sua próxima sessão.</p>
         </div>
 
-        <table class="table-catalogo">
+        <table class="table-catalogo" aria-label="Tabela Catálogo de Filmes">
             <thead> 
                 <tr>
                     <th class="table-catalogo__title" colspan="8">Filmes em Catálogo</th>
@@ -72,13 +72,19 @@
                     <td><audio src="./src/audios/Pecadores.mp3" controls></audio></td>
                 </tr>
             </tbody>
+
+            <tfoot class="table-catalogo__footer">
+                <tr>
+                    <td colspan="8">&copy; 2026 Catálogo de Filmes. Todos os direitos reservados. Os cartazes, sinopses e trailers pertencem aos seus respectivos estúdios e distribuidoras.</td>
+                </tr>
+            </tfoot>
         </table>
 
         <!-- Seção de filme destaque -->
-        <section class="table-catalogo_lancamento">
+        <section class="table-catalogo__lancamento">
             <h2>Filme em Destaque</h2>
 
-            <table class="table-catalogo">
+            <table class="table-catalogo" aria-label="Tabela de Lançamento">
                 <thead> 
                     <tr>
                         <th class="table-alunos__cabecalho" scope="col">Cartaz</th>
@@ -105,7 +111,7 @@
                     </tr>
                 </tbody>
 
-                <tfoot>
+                <tfoot class="table-catalogo__footer">
                     <tr>
                         <td colspan="8">&copy; 2026 Catálogo de Filmes. Todos os direitos reservados. Os cartazes, sinopses e trailers pertencem aos seus respectivos estúdios e distribuidoras.</td>
                     </tr>

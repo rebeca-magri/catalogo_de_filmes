@@ -54,7 +54,7 @@ body{
     background: var(--cor-secundaria);
     border-radius: var(--borda-arredondada);
     color: var(--cor-texto);
-    font-size: var(--espaco-grande);
+    font-size: var(--texto-grande);
 }
 
 .table-alunos__cabecalho{
@@ -76,6 +76,8 @@ body{
 
 .table-catalogo img {
     min-width: 150px;
+    width: 100px;
+    height: auto;
 }
 
 .table-catalogo audio,
@@ -84,22 +86,24 @@ body{
     height: 150px;
 }
 
-.table-catalogo_lancamento h2 {
-    height: 3rem;
+
+.table-catalogo__lancamento{
     border-radius: var(--borda-arredondada);
     background-color: var(--cor-fundo-title-lancamento);
-    display: flex;
     text-align: center;
     justify-content: center;    
 }
 
-.table-catalogo_lancamento h2 {
+.table-catalogo__lancamento h2 {
+    display: flex;
+    justify-content: center;
+    height: 3rem;
     font-size: var(--texto-grande);
     color: var(--cor-title-lancamento);
 }
 
-.table-catalogo_lancamento td,
-.table-catalogo_lancamento th{
+.table-catalogo__lancamento td,
+.table-catalogo__lancamento th{
     border: 1px solid var(--cor-borda-lancamento);
     background-color: var(--cor-fundo-lancamento);
 }
